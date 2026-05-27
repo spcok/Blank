@@ -1,0 +1,6 @@
+{
+  "name": "React & TanStack Template",
+  "description": "A blank React application template pre-configured with React, Vite, Tailwind CSS, TanStack libraries, Zustand, Electric SQL, and Supabase.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
